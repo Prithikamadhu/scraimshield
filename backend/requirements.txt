@@ -1,0 +1,21 @@
+# Core Web API Dependencies (Day 1)
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.9.0
+python-multipart>=0.0.9
+
+# Planned AI / ML Dependencies (Day 2 Integration)
+pandas>=2.2.0
+scikit-learn>=1.5.0
+joblib>=1.4.0
+
+# OCR Screenshot Scanner Dependencies (Day 4)
+rapidocr-onnxruntime>=1.3.0
+pillow>=10.0.0
+
+# Firebase Cloud Firestore Persistence (Optional / Cloud Hosting)
+firebase-admin>=6.5.0
+
+# Testing Dependencies (Day 3)
+pytest>=8.0.0
+httpx>=0.27.0

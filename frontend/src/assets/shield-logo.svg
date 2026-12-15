@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="shieldGrad" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+  </defs>
+  <path
+    d="M32 5L10 14V30C10 44.5 19.4 55.8 32 59C44.6 55.8 54 44.5 54 30V14L32 5Z"
+    fill="#0b1736"
+    stroke="url(#shieldGrad)"
+    stroke-width="3.5"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M23 32.5L29 38.5L42 25.5"
+    stroke="#22d3ee"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

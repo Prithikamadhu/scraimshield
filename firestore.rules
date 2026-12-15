@@ -1,0 +1,12 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // ScamShield accesses Firestore exclusively through the FastAPI backend
+    // using firebase-admin service account credentials (which bypass client rules).
+    // Direct unauthenticated browser access is blocked for security.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

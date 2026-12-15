@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: scamshield-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: cd backend && uvicorn app:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.10.11"
+      - key: SERVE_FRONTEND
+        value: "false"
+      - key: CORS_ORIGINS
+        value: "https://scamshield-c3858.web.app,https://scamshield-c3858.firebaseapp.com,http://localhost:5173,http://127.0.0.1:5173"

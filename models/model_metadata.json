@@ -1,0 +1,56 @@
+{
+  "project": "Nexora AI Lab - ScamShield",
+  "stage": "day2-ml-integrated",
+  "trained_at_utc": "2026-12-15T08:58:19.480056+00:00",
+  "sms_model": {
+    "dataset": "UCI SMS Spam Collection",
+    "total_samples": 5572,
+    "positive_samples_scam": 747,
+    "negative_samples_ham": 4825,
+    "train_samples": 4457,
+    "test_samples": 1115,
+    "algorithm": "TF-IDF (1-2 grams) + Logistic Regression (balanced)",
+    "artifact": "sms_scam_pipeline.joblib",
+    "metrics": {
+      "accuracy": 0.9865,
+      "precision": 0.9653,
+      "recall": 0.9329,
+      "f1_score": 0.9488,
+      "roc_auc": 0.9911,
+      "confusion_matrix": {
+        "true_negative": 961,
+        "false_positive": 5,
+        "false_negative": 10,
+        "true_positive": 139
+      }
+    }
+  },
+  "url_model": {
+    "dataset": "PhiUSIIL Phishing URL Dataset",
+    "total_samples": 235795,
+    "positive_samples_phishing": 100945,
+    "negative_samples_legitimate": 134850,
+    "train_samples": 188636,
+    "test_samples": 47159,
+    "algorithm": "URL Char-NGram TF-IDF + Lexical Features + Logistic Regression",
+    "artifact": "url_phishing_pipeline.joblib",
+    "metrics": {
+      "accuracy": 0.9966,
+      "precision": 1.0,
+      "recall": 0.9922,
+      "f1_score": 0.996,
+      "roc_auc": 0.9989,
+      "confusion_matrix": {
+        "true_negative": 26969,
+        "false_positive": 1,
+        "false_negative": 158,
+        "true_positive": 20031
+      }
+    }
+  },
+  "tranco_index": {
+    "dataset": "Tranco Legitimate Domains List",
+    "total_domains": 1000000,
+    "artifact": "tranco_domains.sqlite"
+  }
+}

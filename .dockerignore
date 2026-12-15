@@ -1,0 +1,26 @@
+# Git & OS
+.git/
+.gitignore
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Node & Python caches
+frontend/node_modules/
+frontend/dist/
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/.pytest_cache/
+*.pyc
+*.log
+
+# Large raw/processed training datasets (models/ artifacts are copied directly)
+dataset/raw/
+dataset/processed/
+dataset/synthetic/
+
+# Local SQLite scan history
+backend/data/*.sqlite
+backend/data/*.db
